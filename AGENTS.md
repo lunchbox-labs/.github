@@ -1,6 +1,6 @@
 # Repository guidance
 
-This repository holds the org profile of My Lunchbox and the standards I want agents to follow in the org's repositories. Each repository's `AGENTS.md` links to the guidance that applies and documents its own commands and exceptions. My Lunchbox is the org's display name; its GitHub handle and npm scope are still `lunchbox-labs`.
+This repository holds the org profile of Lunchbox Labs and the standards I want agents to follow in the org's repositories. Each repository's `AGENTS.md` links to the guidance that applies and documents its own commands and exceptions. The org's GitHub handle and npm scope are `lunchbox-labs`.
 
 - [Org profile](profile/README.md): the README that GitHub shows on the org's page. The root README is a brief introduction with a link to the site; describe the repository here, not in either README.
 - [Common agent guidance](agent-guidance/common.md): conventions for every repository, this one included. Read it first.
