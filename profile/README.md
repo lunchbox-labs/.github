@@ -7,4 +7,5 @@ I started it to learn how GitHub orgs work. Now it holds developer tools, packag
 ## Links
 
 - [Website](https://lunchbox.traejks.dev/)
+- [Compasslet](https://compasslet.traejks.dev/)
 - [npm packages](https://www.npmjs.com/org/lunchbox-labs)
