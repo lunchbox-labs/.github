@@ -1,4 +1,4 @@
-# My Lunchbox
+# Lunchbox Labs
 
 A very official organization with one employee: me, [Trae](https://github.com/TheLunchTrae).
 

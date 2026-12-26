@@ -1,6 +1,6 @@
 # Colors
 
-The official color of My Lunchbox is pink **`#F78AEE`**. These are the colors the org site uses, and the ones to use anywhere else the org needs some.
+The official color of Lunchbox Labs is pink **`#F78AEE`**. These are the colors the org site uses, and the ones to use anywhere else the org needs some.
 
 | Role | Light | Dark |
 | --- | --- | --- |

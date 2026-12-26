@@ -1,6 +1,6 @@
 # Voice and communications policy
 
-My Lunchbox has a staff of one and the communications standards of a multinational. This policy governs the org profile, the site and this repository, including the commits, issues and pull requests in both repositories. It applies to all personnel.
+Lunchbox Labs has a staff of one and the communications standards of a multinational. This policy governs the org profile, the site and this repository, including the commits, issues and pull requests in both repositories. It applies to all personnel.
 
 ## Tone
 
